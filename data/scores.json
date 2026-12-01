@@ -10017,12 +10017,21 @@
     "submittedAt": "2026-12-01T16:51:26.095Z"
   },
   {
-    "player": "Rou",
-    "game": "maptap",
-    "day": "December 1",
-    "score": 915,
-    "raw": "www.maptap.gg December 1\n96🔥 100🎯 91👑 85💫 94🏅\nFinal score: 915",
+    "player": "Eitan",
+    "game": "farflung",
+    "day": "58",
+    "score": 250,
+    "raw": "Farflung #58 · 250/500 km*\nRare · Uncommon · Rare · Uncommon · Miss\nhttps://farflung.game/s/kdnb96?e=58&w=4",
     "date": "2026-12-01",
-    "submittedAt": "2026-12-01T16:54:43.527Z"
+    "submittedAt": "2026-12-01T16:54:37.175Z"
+  },
+  {
+    "player": "Caspar",
+    "game": "farflung",
+    "day": "58",
+    "score": 195,
+    "raw": "Farflung #58 · 195/500 km\nMiss · Uncommon · Elusive · Uncommon · Miss\nhttps://farflung.game/s/5gskkg?e=58",
+    "date": "2026-12-01",
+    "submittedAt": "2026-12-01T16:55:06.026Z"
   }
 ]

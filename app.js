@@ -1,9 +1,13 @@
 'use strict';
 /* Daily Board frontend glue. */
 
-// Backend: always same origin. The server serves both the page and the
-// /api routes, so a blank base works everywhere (localhost and any deploy).
-var API_BASE = '';
+// Backend: same origin where a server serves both the page and the /api routes
+// (localhost and any Render deploy, incl. a friend-hosted one). On a static host
+// like GitHub Pages there is no /api server, so point at the Render backend.
+var RENDER_URL = 'https://daily-board-l49e.onrender.com';
+var servesApi = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ||
+  /\.onrender\.com$/.test(location.hostname);
+var API_BASE = servesApi ? '' : RENDER_URL;
 
 var POLL_MS = 4000;
 var state = { scores: [], win: 'today', parsed: null, name: localStorage.getItem('db_name') || '' };
